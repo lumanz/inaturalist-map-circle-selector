@@ -20,7 +20,7 @@ A userscript that lets you search iNaturalist observations within a circular are
 ## Install
 
 1. Install a userscript manager: [Tampermonkey](https://www.tampermonkey.net/) (recommended), [Greasemonkey](https://www.greasespot.net/), or [Violentmonkey](https://violentmonkey.github.io/)
-2. **[Click here to install](../../raw/main/in.js)** *(update link after publishing)*
+2. **[Click here to install](../../raw/main/inaturalist-map-circle-selector.js)** 
 3. Visit [iNaturalist Observations](https://www.inaturalist.org/observations) — you'll see a 🎯 button in the bottom-right corner
 
 ## Usage
@@ -63,7 +63,7 @@ This script simply provides a convenient UI to construct such URLs.
 ## 安装
 
 1. 安装油猴扩展：推荐 [Tampermonkey](https://www.tampermonkey.net/)，也可用 [Greasemonkey](https://www.greasespot.net/) 或 [Violentmonkey](https://violentmonkey.github.io/)
-2. **[点此安装脚本](../../raw/main/in.js)** *(发布后更新链接)*
+2. **[点此安装脚本](../../raw/main/inaturalist-map-circle-selector.js)** 
 3. 打开 [iNaturalist 观察页面](https://www.inaturalist.org/observations)，右下角会出现 🎯 按钮
 
 ## 使用方法
